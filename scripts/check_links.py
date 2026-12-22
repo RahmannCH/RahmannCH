@@ -31,6 +31,10 @@ def check_external(url: str) -> tuple[bool, str]:
                 # but automated clients are intentionally challenged.
                 if exc.code == 999:
                     return True, "999 anti-bot challenge"
+                if exc.code == 429:
+                    # Rate limiting proves the host is reachable; social
+                    # sites throttle CI runners intermittently (Instagram).
+                    return True, "429 rate limited (warning)"
                 if method == "GET" or exc.code not in (403, 405):
                     return exc.code < 400, str(exc.code)
             except Exception as exc:  # network detail is useful in CI logs
