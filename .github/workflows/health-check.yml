@@ -1,0 +1,44 @@
+name: Profile health check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - assets/**
+      - scripts/**
+      - tests/**
+      - .github/workflows/**
+  pull_request:
+    paths:
+      - README.md
+      - assets/**
+      - scripts/**
+      - tests/**
+      - .github/workflows/**
+  schedule:
+    - cron: "43 2 * * 1"
+
+concurrency:
+  group: health-check-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Local image and asset check
+        run: python scripts/check_links.py
+      - name: External demo and repository check
+        if: github.event_name != 'pull_request'
+        run: python scripts/check_links.py --external
