@@ -2,6 +2,6 @@
 <rect width="560" height="46" rx="8" fill="#0D1117" stroke="#30363D"/>
 <circle cx="18" cy="23" r="5" fill="#27C93F"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="34" y="30" font-family="'Fira Code',Consolas,monospace" font-size="16" fill="#00FFFF" opacity="0">$ shipping PortoRawman + Zadify<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></text>
-<text x="34" y="30" font-family="'Fira Code',Consolas,monospace" font-size="16" fill="#00FFFF" opacity="0">$ building explainable AI tools<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3.2s" begin="3.2s" repeatCount="indefinite"/></text>
+<text x="34" y="30" font-family="'Fira Code',Consolas,monospace" font-size="16" fill="#00FFFF" opacity="0">$ building expert-system tools<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3.2s" begin="3.2s" repeatCount="indefinite"/></text>
 <text x="34" y="30" font-family="'Fira Code',Consolas,monospace" font-size="16" fill="#00FFFF" opacity="0">$ learning in public from Banjarbaru<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3.2s" begin="6.4s" repeatCount="indefinite"/></text>
 </svg>
