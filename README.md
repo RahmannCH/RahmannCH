@@ -14,15 +14,15 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-profile-mobile-static.svg">
     <source media="(max-width: 600px)" srcset="assets/hero-profile-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-profile-static.svg">
-    <img src="assets/hero-profile.svg" width="840" alt="profile.ts: Muhammad Nur Rahman, S1 Computer Science at Lambung Mangkurat University. Focus: Web Products, Explainable AI, Interactive Learning. Flagship: PortoRawman. Status: Shipping PortoRawman + Zadify.">
+    <img src="assets/hero-profile.svg" width="840" alt="profile.ts: Muhammad Nur Rahman, S1 Computer Science at Lambung Mangkurat University. Focus: Web Products, Expert Systems, Interactive Learning. Flagship: PortoRawman. Status: Shipping PortoRawman + Zadify.">
   </picture>
 </a>
 
-<p><strong>Web products, explainable AI, and interactive learning tools. Built, deployed, and open to inspect.</strong></p>
+<p><strong>Web products, Expert Systems, and interactive learning tools. Built, deployed, and open to inspect.</strong></p>
 
 <p align="center">
   <img src="assets/badges/status.svg" alt="Status: shipping PortoRawman and Zadify">
-  <img src="assets/badges/focus.svg" alt="Focus: web, explainable AI, interactive learning">
+  <img src="assets/badges/focus.svg" alt="Focus: web, Expert Systems, interactive learning">
   <img src="assets/badges/campus.svg" alt="Campus: Computer Science at Universitas Lambung Mangkurat">
   <img src="assets/badges/health.svg" alt="Live services health, refreshed by GitHub Actions">
 </p>
@@ -30,7 +30,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-status-static.svg">
-    <img src="assets/typing-status.svg" width="560" alt="Status: shipping PortoRawman and Zadify, building explainable AI tools, learning in public from Banjarbaru">
+    <img src="assets/typing-status.svg" width="560" alt="Status: shipping PortoRawman and Zadify, building expert-system tools, learning in public from Banjarbaru">
   </picture>
 </p>
 
@@ -95,7 +95,7 @@ Most of what I build is live and clickable: an Islamic workspace, a keyboard-fir
     <td width="50%" valign="top">
       <a href="https://code-chrome.vercel.app" title="Launch CodeChrome"><img src="assets/previews/codechrome.svg" width="100%" alt="CodeChrome keyboard-first dashboard with clock and app grid, live screenshot"></a>
       <h4>CodeChrome</h4>
-      <p> A keyboard-first browser dashboard with synthesized mechanical switch sounds, an app drawer, and live AI assistance.</p>
+      <p> A keyboard-first browser dashboard with synthesized mechanical switch sounds, an app drawer, and a live assistant.</p>
       <p><code>TypeScript · Vite · Web Audio</code> — <a href="https://code-chrome.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/CodeChrome">Repository</a></p>
     </td>
     <td width="50%" valign="top">
@@ -166,7 +166,7 @@ Most of what I build is live and clickable: an Islamic workspace, a keyboard-fir
         <summary><b>How the featured systems fit together</b></summary>
         <br>
         PortoRawman is the front door. Zadify and CodeChrome are product-style web apps.
-        ClassTon, Why-FI, and Pandu Beasiswa are learning and explainable-AI systems.
+        ClassTon, Why-FI, and Pandu Beasiswa are learning and rule-based expert systems.
         PRD-Studio, Warung Rawman, Game-Farm-2.0, VirtualPet DFA, and SiLumbung
         cover product workflow, offline POS, game loops, automata, and data structures.
         Every screenshot above is the real program. The web projects link to live
@@ -229,7 +229,7 @@ Most of what I build is live and clickable: an Islamic workspace, a keyboard-fir
 <span id="academic"></span>
 ## Academic
 
-- **Universitas Lambung Mangkurat** — B.Sc. Computer Science, Faculty of Mathematics and Natural Sciences. Focus: software engineering, algorithms, automata, and AI systems.
+- **Universitas Lambung Mangkurat** — B.Sc. Computer Science, Faculty of Mathematics and Natural Sciences. Focus: software engineering, algorithms, automata, and expert systems.
 - **SMKN 1 Banjarmasin** — Computer Networks and Telecommunications, graduated 2025. Focus: networking, routing, and server administration.
 
 
