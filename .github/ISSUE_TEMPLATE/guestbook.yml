@@ -1,18 +1,25 @@
-name: ✍️ Sign Profile Guestbook
-description: Leave a message on Muhammad Nur Rahman's GitHub Profile!
-title: "Guestbook: [Your Name or Message]"
+name: Sign the guestbook
+description: Leave a short moderated message for RahmannCH
+title: "Guestbook: Hello"
 labels: ["guestbook"]
 body:
   - type: markdown
     attributes:
       value: |
-        ### Thanks for stopping by!
-        Leave your friendly comment, shout-out, or feedback. This message will be automatically rendered in the Guestbook section of the profile README.
+        Thanks for visiting. Entries are moderated before publication.
+        Please keep it short, friendly, and link-free.
   - type: textarea
     id: message
     attributes:
-      label: Your Message
-      description: Write what's on your mind (keep it respectful!)
-      placeholder: "Loved your Zadify app! Great UI and engineering."
+      label: Message
+      description: Maximum 180 characters. Links and mentions are rejected.
+      placeholder: Loved the explainable systems work. Keep shipping.
     validations:
       required: true
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Guestbook rules
+      options:
+        - label: My message is friendly, contains no link, and can be published with my GitHub username.
+          required: true

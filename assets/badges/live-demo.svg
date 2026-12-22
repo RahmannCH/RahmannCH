@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28" role="img" aria-label="▶: Live Demo">
+<rect width="102" height="28" rx="4" fill="#161B22"/>
+<rect x="21" width="81" height="28" rx="4" fill="#00FFFF"/>
+<rect x="21" width="6" height="28" fill="#00FFFF"/>
+<text x="11" y="18" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="11" fill="#E6EDF3">▶</text>
+<text x="62" y="18" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="11" font-weight="bold" fill="#0D1117">Live Demo</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="profile.ts: Muhammad Nur Rahman, Computer Science at Universitas Lambung Mangkurat. Focus web products, explainable AI, interactive learning. Flagship PortoRawman.">
+<rect width="640" height="360" rx="16" fill="#0D1117" stroke="#30363D"/>
+<rect width="640" height="48" rx="16" fill="#161B22"/><circle cx="28" cy="24" r="8" fill="#FF5F57"/><circle cx="56" cy="24" r="8" fill="#FEBC2E"/><circle cx="84" cy="24" r="8" fill="#28C840"/>
+<text x="116" y="31" font-family="Verdana,sans-serif" font-size="18" fill="#E6EDF3">profile.ts</text>
+<g font-family="'Fira Code',Consolas,monospace" font-size="24">
+<text x="36" y="104" fill="#FF7B72">const <tspan fill="#E6EDF3">me = {</tspan></text>
+<text x="64" y="148" fill="#79C0FF">name: <tspan fill="#A5D6FF">"Muhammad Nur Rahman"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+<text x="64" y="192" fill="#79C0FF">focus: <tspan fill="#A5D6FF">"Web · Explainable AI"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+<text x="64" y="236" fill="#79C0FF">flagship: <tspan fill="#00FFFF" font-weight="bold">"PortoRawman"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+<text x="64" y="280" fill="#79C0FF">status: <tspan fill="#A5D6FF">"Shipping Zadify"</tspan></text>
+<text x="36" y="324" fill="#E6EDF3">}<tspan fill="#00FFFF">▌</tspan><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></text>
+</g></svg>

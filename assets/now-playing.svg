@@ -1,36 +1,21 @@
-<svg width="480" height="180" viewBox="0 0 480 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="radial-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00ffff" />
-      <stop offset="100%" stop-color="#0d1117" />
-    </radialGradient>
-  </defs>
-  <rect width="480" height="180" rx="16" fill="#0d1117" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
-  <rect width="480" height="180" rx="16" fill="url(#radial-glow)" opacity="0.15" />
-  
-  <g transform="translate(25, 25)">
-    <rect width="130" height="130" rx="12" fill="#161b22" stroke="rgba(255,255,255,0.04)" />
-    <g transform="translate(65, 65)">
-      <circle r="50" fill="#010409" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
-      <g class="disc-inner">
-        <circle r="50" fill="none" stroke="#00ffff" stroke-width="1" opacity="0.2" stroke-dasharray="10 5" />
-        <circle r="40" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
-        <circle r="12" fill="#0d1117" stroke="#00ffff" stroke-width="1" />
-      </g>
-    </g>
-  </g>
-  <g transform="translate(175, 35)">
-    <text x="0" y="18" fill="#c6eaee" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5">⚡ NOW LISTENING</text>
-    <text x="0" y="52" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Zadify Live Audio</text>
-    <text x="0" y="76" fill="#8b949e" font-family="sans-serif" font-size="12" font-weight="500">QS. Ar-Rahman • Murottal Mishari</text>
-    <g transform="translate(0, 105)">
-      <rect x="0" y="28" width="8" height="12" rx="2" fill="#00ffff" />
-      <rect x="15" y="8" width="8" height="32" rx="2" fill="#0082fc" />
-      <rect x="30" y="20" width="8" height="20" rx="2" fill="#00ffff" />
-      <rect x="45" y="0" width="8" height="40" rx="2" fill="#0082fc" />
-      <rect x="60" y="24" width="8" height="16" rx="2" fill="#00ffff" />
-    </g>
-    <rect x="190" y="135" width="65" height="18" rx="9" fill="rgba(0,255,255,0.06)" stroke="rgba(0,255,255,0.15)" />
-    <text x="222" y="148" text-anchor="middle" fill="#00ffff" font-family="monospace" font-size="10" font-weight="700">REALTIME</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160" role="img" aria-label="Now playing in Zadify: murottal audio">
+<rect width="560" height="160" rx="14" fill="#0D1117" stroke="#30363D"/>
+<g transform="translate(88,80)"><circle r="52" fill="#010409" stroke="#30363D" stroke-width="2"/>
+<circle r="44" fill="none" stroke="#00FFFF" stroke-opacity="0.35" stroke-dasharray="10 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></circle>
+<circle r="13" fill="#0D1117" stroke="#00FFFF"/></g>
+<text x="172" y="42" font-family="Verdana,sans-serif" font-size="11" font-weight="bold" letter-spacing="2" fill="#00FFFF">NOW PLAYING · ZADIFY</text>
+<text x="172" y="68" font-family="Verdana,sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF">Murottal, Web Audio engine</text>
+<text x="172" y="90" font-family="Verdana,sans-serif" font-size="12" fill="#8B949E">Tap to open the Zadify audio workspace</text>
+<rect x="196" y="102" width="11" height="26" rx="3" fill="#00FFFF"><animate attributeName="height" values="26;13;26" dur="0.90s" repeatCount="indefinite"/><animate attributeName="y" values="102;115;102" dur="0.90s" repeatCount="indefinite"/></rect>
+<rect x="216" y="88" width="11" height="40" rx="3" fill="#0082FC"><animate attributeName="height" values="40;20;40" dur="1.01s" repeatCount="indefinite"/><animate attributeName="y" values="88;108;88" dur="1.01s" repeatCount="indefinite"/></rect>
+<rect x="236" y="110" width="11" height="18" rx="3" fill="#00FFFF"><animate attributeName="height" values="18;9;18" dur="1.12s" repeatCount="indefinite"/><animate attributeName="y" values="110;119;110" dur="1.12s" repeatCount="indefinite"/></rect>
+<rect x="256" y="94" width="11" height="34" rx="3" fill="#0082FC"><animate attributeName="height" values="34;17;34" dur="1.23s" repeatCount="indefinite"/><animate attributeName="y" values="94;111;94" dur="1.23s" repeatCount="indefinite"/></rect>
+<rect x="276" y="84" width="11" height="44" rx="3" fill="#00FFFF"><animate attributeName="height" values="44;22;44" dur="1.34s" repeatCount="indefinite"/><animate attributeName="y" values="84;106;84" dur="1.34s" repeatCount="indefinite"/></rect>
+<rect x="296" y="106" width="11" height="22" rx="3" fill="#0082FC"><animate attributeName="height" values="22;11;22" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y" values="106;117;106" dur="1.45s" repeatCount="indefinite"/></rect>
+<rect x="316" y="90" width="11" height="38" rx="3" fill="#00FFFF"><animate attributeName="height" values="38;19;38" dur="1.56s" repeatCount="indefinite"/><animate attributeName="y" values="90;109;90" dur="1.56s" repeatCount="indefinite"/></rect>
+<rect x="336" y="100" width="11" height="28" rx="3" fill="#0082FC"><animate attributeName="height" values="28;14;28" dur="1.67s" repeatCount="indefinite"/><animate attributeName="y" values="100;114;100" dur="1.67s" repeatCount="indefinite"/></rect>
+<rect x="356" y="86" width="11" height="42" rx="3" fill="#00FFFF"><animate attributeName="height" values="42;21;42" dur="1.78s" repeatCount="indefinite"/><animate attributeName="y" values="86;107;86" dur="1.78s" repeatCount="indefinite"/></rect>
+<rect x="376" y="108" width="11" height="20" rx="3" fill="#0082FC"><animate attributeName="height" values="20;10;20" dur="1.89s" repeatCount="indefinite"/><animate attributeName="y" values="108;118;108" dur="1.89s" repeatCount="indefinite"/></rect>
+<rect x="396" y="96" width="11" height="32" rx="3" fill="#00FFFF"><animate attributeName="height" values="32;16;32" dur="2.00s" repeatCount="indefinite"/><animate attributeName="y" values="96;112;96" dur="2.00s" repeatCount="indefinite"/></rect>
+<rect x="416" y="104" width="11" height="24" rx="3" fill="#0082FC"><animate attributeName="height" values="24;12;24" dur="2.11s" repeatCount="indefinite"/><animate attributeName="y" values="104;116;104" dur="2.11s" repeatCount="indefinite"/></rect>
 </svg>
