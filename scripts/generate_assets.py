@@ -33,7 +33,7 @@ def pill(name, text, color="#00FFFF", height=36):
     (BADGES / f"{name}.svg").write_text(svg)
 
 badge("status", "status", "shipping PortoRawman + Zadify")
-badge("focus", "focus", "web · explainable AI · interactive learning", "#1F6FEB", False)
+badge("focus", "focus", "web · Expert Systems · interactive learning", "#1F6FEB", False)
 badge("campus", "campus", "Computer Science @ ULM", "#FFD700")
 badge("live-demo", "▶", "Live Demo")
 badge("source", "◆", "Source Code", "#30363D", False)
@@ -58,7 +58,7 @@ for name, label, color in tech:
     p.write_text(p.read_text().replace('fill="#FFFFFF">●', f'fill="{color}">●'))
 
 # Typing status line (SMIL, works inside GitHub <img> SVG)
-lines = ["shipping PortoRawman + Zadify", "building explainable AI tools", "learning in public from Banjarbaru"]
+lines = ["shipping PortoRawman + Zadify", "building expert-system tools", "learning in public from Banjarbaru"]
 texts = ""
 for i, line in enumerate(lines):
     begin = i * 3.2
@@ -113,14 +113,14 @@ for _name in ("typing-status", "tech-matrix", "now-playing"):
     if _name == "typing-status":
         _svg = _svg.replace('opacity="0">', 'opacity="1">', 1)
     (ROOT / "assets" / f"{_name}-static.svg").write_text(_svg)
-_hero = """<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="profile.ts: Muhammad Nur Rahman, Computer Science at Universitas Lambung Mangkurat. Focus web products, explainable AI, interactive learning. Flagship PortoRawman.">
+_hero = """<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="profile.ts: Muhammad Nur Rahman, Computer Science at Universitas Lambung Mangkurat. Focus web products, Expert Systems, interactive learning. Flagship PortoRawman.">
 <rect width="640" height="360" rx="16" fill="#0D1117" stroke="#30363D"/>
 <rect width="640" height="48" rx="16" fill="#161B22"/><circle cx="28" cy="24" r="8" fill="#FF5F57"/><circle cx="56" cy="24" r="8" fill="#FEBC2E"/><circle cx="84" cy="24" r="8" fill="#28C840"/>
 <text x="116" y="31" font-family="Verdana,sans-serif" font-size="18" fill="#E6EDF3">profile.ts</text>
 <g font-family="'Fira Code',Consolas,monospace" font-size="24">
 <text x="36" y="104" fill="#FF7B72">const <tspan fill="#E6EDF3">me = {</tspan></text>
 <text x="64" y="148" fill="#79C0FF">name: <tspan fill="#A5D6FF">"Muhammad Nur Rahman"</tspan><tspan fill="#E6EDF3">,</tspan></text>
-<text x="64" y="192" fill="#79C0FF">focus: <tspan fill="#A5D6FF">"Web · Explainable AI"</tspan><tspan fill="#E6EDF3">,</tspan></text>
+<text x="64" y="192" fill="#79C0FF">focus: <tspan fill="#A5D6FF">"Web · Expert Systems"</tspan><tspan fill="#E6EDF3">,</tspan></text>
 <text x="64" y="236" fill="#79C0FF">flagship: <tspan fill="#00FFFF" font-weight="bold">"PortoRawman"</tspan><tspan fill="#E6EDF3">,</tspan></text>
 <text x="64" y="280" fill="#79C0FF">status: <tspan fill="#A5D6FF">"Shipping Zadify"</tspan></text>
 <text x="36" y="324" fill="#E6EDF3">}<tspan fill="#00FFFF">▌</tspan><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></text>
