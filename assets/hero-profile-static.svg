@@ -85,7 +85,7 @@
 
     <!-- Line 05 -->
     <text y="88" x="20">
-      <tspan class="prop">focus</tspan>: [<tspan class="str">"Web Products"</tspan>, <tspan class="str">"Explainable AI"</tspan>, <tspan class="str">"Interactive Learning"</tspan>],
+      <tspan class="prop">focus</tspan>: [<tspan class="str">"Web Products"</tspan>, <tspan class="str">"Expert Systems"</tspan>, <tspan class="str">"Interactive Learning"</tspan>],
     </text>
 
     <!-- Line 06 -->
