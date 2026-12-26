@@ -27,8 +27,10 @@ jobs:
             console.log('Fetching latest activity...');
             const events = await github.rest.activity.listPublicEventsForUser({
               username: context.repo.owner,
-              per_page: 15
+              per_page: 30
             });
+            
+            const escapeHtml = (value) => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
             
             let activityLog = '\n<ul>\n';
             let count = 0;
@@ -36,13 +38,19 @@ jobs:
               if (count >= 5) break;
               if (event.type === 'PushEvent') {
                 const repoName = event.repo.name;
-                const commitList = Array.isArray(event.payload.commits) ? event.payload.commits : [];
-                const commits = event.payload.size ?? commitList.length;
-                const msg = commitList[0]?.message.split('\n')[0] || 'Updates';
-                activityLog += `  <li>🚀 Pushed <b>${commits}</b> commit(s) to <a href="https://github.com/${repoName}">${repoName}</a>: <i>"${msg}"</i></li>\n`;
+                const actor = event.actor?.login || '';
+                if (actor.includes('[bot]')) continue;
+                if (repoName === `${context.repo.owner}/${context.repo.repo}`) continue;
+                let msg = 'Updates';
+                try {
+                  const [owner, repo] = repoName.split('/');
+                  const commit = await github.rest.repos.getCommit({ owner, repo, ref: event.payload.head });
+                  msg = commit.data.commit.message.split('\n')[0] || 'Updates';
+                } catch (e) {}
+                activityLog += `  <li>🚀 Pushed to <a href="https://github.com/${repoName}">${escapeHtml(repoName)}</a>: <i>"${escapeHtml(msg)}"</i></li>\n`;
                 count++;
               } else if (event.type === 'IssuesEvent' && event.payload.action === 'opened') {
-                activityLog += `  <li>🐛 Opened issue in <a href="https://github.com/${event.repo.name}">${event.repo.name}</a></li>\n`;
+                activityLog += `  <li>🐛 Opened issue in <a href="https://github.com/${event.repo.name}">${event.repo.name}</a>: <i>"${event.payload.issue.title}"</i></li>\n`;
                 count++;
               } else if (event.type === 'CreateEvent' && event.payload.ref_type === 'repository') {
                 activityLog += `  <li>🎉 Created a new repository <a href="https://github.com/${event.repo.name}">${event.repo.name}</a></li>\n`;
@@ -51,15 +59,16 @@ jobs:
             }
             activityLog += '</ul>\n';
             
-            if (count > 0) {
-              // Replace section in README
-              const regex = /<!-- ACTIVITY_START -->[\s\S]*<!-- ACTIVITY_END -->/;
-              const replacement = `<!-- ACTIVITY_START -->\n${activityLog}\n<!-- ACTIVITY_END -->`;
-              if (regex.test(readme)) {
-                readme = readme.replace(regex, replacement);
-              } else {
-                readme += `\n\n## ⚡ Recent Development Activity\n<!-- ACTIVITY_START -->\n${activityLog}\n<!-- ACTIVITY_END -->\n`;
-              }
+            if (count === 0) {
+              activityLog = '\nNo recent public activity yet.\n';
+            }
+            // Replace section in README
+            const regex = /<!-- ACTIVITY_START -->[\s\S]*<!-- ACTIVITY_END -->/;
+            const replacement = `<!-- ACTIVITY_START -->\n${activityLog}\n<!-- ACTIVITY_END -->`;
+            if (regex.test(readme)) {
+              readme = readme.replace(regex, replacement);
+            } else {
+              readme += `\n\n## ⚡ Recent Development Activity\n<!-- ACTIVITY_START -->\n${activityLog}\n<!-- ACTIVITY_END -->\n`;
             }
             
             // 2. Simple Health Status (Ping test)
@@ -71,9 +80,9 @@ jobs:
                 if (!res.ok) allUp = false;
               } catch(e) { allUp = false; }
             }
-            
-            const statusBadge = allUp 
-              ? 'https://img.shields.io/badge/Services-99.9%25_Operational-34d399?style=flat-square&logo=vercel&logoColor=black'
+                
+            const statusBadge = allUp
+              ? 'https://img.shields.io/badge/Services-99.9%25_Operational-34d399?style=flat-square&logo=vercel&logoColor=white'
               : 'https://img.shields.io/badge/Services-Degraded-ef4444?style=flat-square&logo=vercel&logoColor=white';
               
             const badgeRegex = /<!-- HEALTH_START -->[\s\S]*<!-- HEALTH_END -->/;
