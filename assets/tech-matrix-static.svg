@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Tech matrix: TypeScript, Next.js, React, Python, Java, Pyodide, Canvas, Web Audio, PWA, Vercel">
+<rect width="840" height="300" rx="10" fill="#0D1117" stroke="#30363D"/>
+<ellipse cx="420" cy="150" rx="300" ry="105" fill="none" stroke="#00FFFF" stroke-opacity="0.25" stroke-dasharray="6 6"></ellipse>
+<ellipse cx="420" cy="150" rx="190" ry="64" fill="none" stroke="#FFD700" stroke-opacity="0.2" stroke-dasharray="4 8"></ellipse>
+<circle cx="420" cy="150" r="34" fill="#161B22" stroke="#00FFFF"/>
+<text x="420" y="146" text-anchor="middle" font-family="Verdana,sans-serif" font-size="13" font-weight="bold" fill="#00FFFF">RahmannCH</text>
+<text x="420" y="164" text-anchor="middle" font-family="Verdana,sans-serif" font-size="10" fill="#8B949E">build · ship · explain</text>
+<g><circle cx="720" cy="150" r="5" fill="#00FFFF"></circle>
+<text x="720" y="138" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">TypeScript</text></g>
+<g><circle cx="663" cy="212" r="5" fill="#00FFFF"></circle>
+<text x="663" y="200" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Next.js</text></g>
+<g><circle cx="513" cy="250" r="5" fill="#00FFFF"></circle>
+<text x="513" y="238" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">React</text></g>
+<g><circle cx="327" cy="250" r="5" fill="#00FFFF"></circle>
+<text x="327" y="238" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Python</text></g>
+<g><circle cx="177" cy="212" r="5" fill="#00FFFF"></circle>
+<text x="177" y="200" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Java</text></g>
+<g><circle cx="120" cy="150" r="5" fill="#00FFFF"></circle>
+<text x="120" y="138" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Pyodide</text></g>
+<g><circle cx="177" cy="88" r="5" fill="#00FFFF"></circle>
+<text x="177" y="76" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Canvas</text></g>
+<g><circle cx="327" cy="50" r="5" fill="#00FFFF"></circle>
+<text x="327" y="38" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Web Audio</text></g>
+<g><circle cx="513" cy="50" r="5" fill="#00FFFF"></circle>
+<text x="513" y="38" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">PWA</text></g>
+<g><circle cx="663" cy="88" r="5" fill="#00FFFF"></circle>
+<text x="663" y="76" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#E6EDF3">Vercel</text></g>
+</svg>

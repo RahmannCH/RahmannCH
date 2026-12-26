@@ -1,204 +1,225 @@
 <div align="center">
 
-<!-- Quick Interactive Navigation Bar with Guaranteed Anchor Resolvers -->
 <p align="center">
-  <a href="#overview"><b>[ 🏠 Overview ]</b></a> &nbsp;•&nbsp;
-  <a href="#projects"><b>[ 🚀 Projects ]</b></a> &nbsp;•&nbsp;
-  <a href="#tech"><b>[ ⚡ Tech Arsenal ]</b></a> &nbsp;•&nbsp;
-  <a href="#academic"><b>[ 🎓 Background ]</b></a> &nbsp;•&nbsp;
-  <a href="#analytics"><b>[ 📊 Analytics ]</b></a> &nbsp;•&nbsp;
-  <a href="#guestbook"><b>[ ✍️ Guestbook ]</b></a> &nbsp;•&nbsp;
-  <a href="#connect"><b>[ 🌐 Connect ]</b></a>
+  <a href="#featured-projects"><b>[ Projects ]</b></a> &nbsp;•&nbsp;
+  <a href="#tech-arsenal"><b>[ Tech ]</b></a> &nbsp;•&nbsp;
+  <a href="#academic"><b>[ Academic ]</b></a> &nbsp;•&nbsp;
+  <a href="#activity"><b>[ Activity ]</b></a> &nbsp;•&nbsp;
+  <a href="#guestbook"><b>[ Guestbook ]</b></a> &nbsp;•&nbsp;
+  <a href="#connect"><b>[ Connect ]</b></a>
 </p>
 
-<br/>
-
-<!-- Clickable Animated IDE Window Hero (Links to Live Interactive Portfolio) -->
-<a href="https://biodata-saya-one.vercel.app/" target="_blank" title="Click to open Interactive Portfolio">
-  <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/hero-animated.svg?v=20261001" width="840" alt="Muhammad Nur Rahman - Interactive IDE Profile" />
+<a href="https://porto-rawman.vercel.app" title="Open PortoRawman, my main portfolio">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-profile-mobile-static.svg">
+    <source media="(max-width: 600px)" srcset="assets/hero-profile-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-profile-static.svg">
+    <img src="assets/hero-profile.svg" width="840" alt="profile.ts: Muhammad Nur Rahman, S1 Computer Science at Lambung Mangkurat University. Focus: Web Products, Expert Systems, Interactive Learning. Flagship: PortoRawman. Status: Shipping PortoRawman + Zadify.">
+  </picture>
 </a>
 
-<br/><br/>
-
-### 🌌 Exploring CyberSecurity • Crafting AI-Driven Web Apps • Engineering 3D UI
+<p><strong>Web products, Expert Systems, and interactive learning tools. Built, deployed, and open to inspect.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/RahmannCH/Zadify" target="_blank"><img src="https://img.shields.io/badge/Status-Building_Zadify_2.0-00FFFF?style=flat-square&logo=visualstudiocode&logoColor=black" alt="Status" /></a>
-  <img src="https://img.shields.io/badge/Focus-Fullstack_TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Campus-ULM_FMIPA-FFD700?style=flat-square&logo=googleclassroom&logoColor=black" alt="Campus" />
-  <br/><br/>
-  <!-- HEALTH_START --><!-- HEALTH_END -->
+  <img src="assets/badges/status.svg" alt="Status: shipping PortoRawman and Zadify">
+  <img src="assets/badges/focus.svg" alt="Focus: web, Expert Systems, interactive learning">
+  <img src="assets/badges/campus.svg" alt="Campus: Computer Science at Universitas Lambung Mangkurat">
+  <img src="assets/badges/health.svg" alt="Live services health, refreshed by GitHub Actions">
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-status-static.svg">
+    <img src="assets/typing-status.svg" width="560" alt="Status: shipping PortoRawman and Zadify, building expert-system tools, learning in public from Banjarbaru">
+  </picture>
+</p>
+
+<p><b><a href="https://porto-rawman.vercel.app">Open PortoRawman</a></b> · <b><a href="https://zadify.vercel.app">Explore Zadify</a></b> · <b><a href="https://github.com/RahmannCH/RahmannCH/issues/new?template=guestbook.yml&title=Guestbook%3A+Hello!">Sign the guestbook</a></b></p>
 
 </div>
 
-<br/>
+---
 
 <span id="overview"></span>
-## 🏠 Overview
+## Overview
 
-Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)** with a solid infrastructure & network engineering background from **SMKN 1 Banjarmasin (TJKT)**. Specializing in high-performance web ecosystems, procedural audio engines, hardware-accelerated UI/UX motion (Glassmorphism & 3D accents), and autonomous multi-agent systems.
+I'm **Muhammad Nur Rahman (RahmannCH)**, a Computer Science student at **Universitas Lambung Mangkurat**, with a background in computer networks and telecommunications from SMKN 1 Banjarmasin.
 
-> **Try my interactive terminal card directly in your terminal:**
-> ```bash
-> npx rahmannch
-> ```
+Most of what I build is live and clickable: an Islamic workspace, a keyboard-first dashboard, and expert systems that show their reasoning instead of just giving an answer.
 
 ---
 
-<span id="projects"></span>
-## 🚀 Featured Projects
+<span id="featured-projects"></span>
+## Featured Projects
+
+### PortoRawman
+
+<a href="https://porto-rawman.vercel.app" title="Launch PortoRawman">
+  <img src="assets/previews/portorawman.svg" width="100%" alt="PortoRawman portfolio homepage, live screenshot">
+</a>
+
+**PortoRawman** is my main portfolio: projects, background, and contact in one interactive site. Start here.
+
+`Next.js · TypeScript` — **[Launch](https://porto-rawman.vercel.app)** · **[Source](https://github.com/RahmannCH/porto3.0)**
+
+<br>
 
 <table width="100%">
-  <!-- Project 1: Zadify (Flagship Spotlight) -->
   <tr>
-    <td colspan="2" valign="top">
-      <div align="center">
-        <h3>🕋 Zadify — The Islamic Super-App</h3>
-        <p>Comprehensive Quranic workspace featuring real-time Web Audio Murottal, Gemini AI Mentor, and 3D Qibla Compass.</p>
-        <a href="https://zadify.vercel.app" target="_blank" title="Launch Zadify Live Demo">
-          <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/preview-zadify.png?v=20261001" width="98%" alt="Zadify Preview" style="border-radius: 8px;" />
-        </a>
-        <br/><br/>
-        <a href="https://zadify.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00FFFF?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo"/>
-        </a>
-        &nbsp;
-        <a href="https://github.com/RahmannCH/Zadify" target="_blank">
-          <img src="https://img.shields.io/badge/Source_Code-1A1A1A?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
-        </a>
-      </div>
-      <br/>
+    <td width="58%" valign="top">
+      <a href="https://zadify.vercel.app" title="Launch Zadify">
+        <img src="assets/previews/zadify.svg" width="100%" alt="Zadify dashboard with prayer times and daily worship modules, live screenshot">
+      </a>
     </td>
-  </tr>
-
-  <!-- Project 2 & 3: CodeChrome & Game-Farm -->
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>⌨️ CodeChrome</h3>
-        <p>Keyboard-first browser dashboard with synthesized switch sound effects & live AI streaming.</p>
-        <a href="https://code-chrome.vercel.app" target="_blank" title="Launch CodeChrome Live Demo">
-          <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/preview-codechrome.png?v=20261001" width="96%" alt="CodeChrome Preview" style="border-radius: 8px;" />
-        </a>
-        <br/><br/>
-        <a href="https://code-chrome.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00FFFF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo"/>
-        </a>
-        &nbsp;
-        <a href="https://github.com/RahmannCH/CodeChrome" target="_blank">
-          <img src="https://img.shields.io/badge/Repository-1A1A1A?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-        </a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🚜 Game-Farm-2.0</h3>
-        <p>2D agricultural simulator built entirely on native HTML5 Canvas 2D without external game engines.</p>
-        <a href="https://game-farm-2-0.vercel.app" target="_blank" title="Launch Game-Farm-2.0 Live Demo">
-          <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/preview-gamefarm.png?v=20261001" width="96%" alt="Game Farm Preview" style="border-radius: 8px;" />
-        </a>
-        <br/><br/>
-        <a href="https://game-farm-2-0.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00FFFF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo"/>
-        </a>
-        &nbsp;
-        <a href="https://github.com/RahmannCH/Game-Farm-2.0" target="_blank">
-          <img src="https://img.shields.io/badge/Repository-1A1A1A?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-        </a>
-      </div>
-    </td>
-  </tr>
-
-  <!-- Project 4 & 5: VirtualPet DFA & Biodata -->
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🦈 VirtualPet DFA</h3>
-        <p>College simulation system mathematically modeled with a Deterministic Finite Automaton (5-tuple DFA).</p>
-        <a href="https://virtual-pet-tekom.vercel.app" target="_blank" title="Launch VirtualPet Live Demo">
-          <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/preview-virtualpet.png?v=20261001" width="96%" alt="VirtualPet DFA Preview" style="border-radius: 8px;" />
-        </a>
-        <br/><br/>
-        <a href="https://virtual-pet-tekom.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00FFFF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo"/>
-        </a>
-        &nbsp;
-        <a href="https://github.com/RahmannCH/VirtualPet_TeKom" target="_blank">
-          <img src="https://img.shields.io/badge/Repository-1A1A1A?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-        </a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🖥️ Biodata Saya Portal</h3>
-        <p>Futuristic cybernetic portfolio website with neon matrix themes, particle effects & audio SFX.</p>
-        <a href="https://biodata-saya-one.vercel.app/" target="_blank" title="Launch Portfolio Portal">
-          <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/preview-portfolio.png?v=20261001" width="96%" alt="Biodata Preview" style="border-radius: 8px;" />
-        </a>
-        <br/><br/>
-        <a href="https://biodata-saya-one.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00FFFF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo"/>
-        </a>
-        &nbsp;
-        <a href="https://github.com/RahmannCH/Biodata-Saya" target="_blank">
-          <img src="https://img.shields.io/badge/Repository-1A1A1A?style=flat-square&logo=github&logoColor=white" alt="Repo"/>
-        </a>
-      </div>
+    <td width="42%" valign="top">
+      <h3>Zadify</h3>
+      <p>An Islamic workspace in one PWA: Qur'an reader, murottal audio, prayer times, 3D qibla compass, Hijri calendar, and sharia calculators.</p>
+      <p><code>Next.js · TypeScript · Web Audio · PWA</code></p>
+      <p><a href="https://zadify.vercel.app"><img src="assets/badges/live-demo.svg" alt="Zadify live demo"></a>
+      <a href="https://github.com/RahmannCH/Zadify"><img src="assets/badges/source.svg" alt="Zadify source code"></a></p>
     </td>
   </tr>
 </table>
 
----
-
-<span id="tech"></span>
-## ⚡ Technical Arsenal
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/tech-matrix.svg?v=20261002" width="840" alt="Capability Matrix & System Architecture" />
+  <a href="https://zadify.vercel.app" title="Open Zadify audio workspace">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/now-playing-static.svg">
+      <img src="assets/now-playing.svg" width="560" alt="Zadify murottal audio workspace">
+    </picture>
+  </a>
 </div>
-
-<br/>
 
 <table width="100%">
   <tr>
-    <td width="25%" valign="top"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" />
+    <td width="50%" valign="top">
+      <a href="https://code-chrome.vercel.app" title="Launch CodeChrome"><img src="assets/previews/codechrome.svg" width="100%" alt="CodeChrome keyboard-first dashboard with clock and app grid, live screenshot"></a>
+      <h4>CodeChrome</h4>
+      <p> A keyboard-first browser dashboard with synthesized mechanical switch sounds, an app drawer, and a live assistant.</p>
+      <p><code>TypeScript · Vite · Web Audio</code> — <a href="https://code-chrome.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/CodeChrome">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://classton.vercel.app" title="Launch ClassTon"><img src="assets/previews/classton.svg" width="100%" alt="ClassTon Python learning interface with chapters and code editor, live screenshot"></a>
+      <h4>ClassTon</h4>
+      <p> Learn Python in the browser: structured chapters, an editor, automatic checking, and XP. Code runs client-side via Pyodide.</p>
+      <p><code>React · TypeScript · Pyodide</code> — <a href="https://classton.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/ClassTon">Repository</a></p>
     </td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Frontend & UI/UX</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-      <img src="https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="Canvas" />
+    <td width="50%" valign="top">
+      <a href="https://prd-rawman.vercel.app" title="Launch PRD-Studio"><img src="assets/previews/prd-studio.svg" width="100%" alt="PRD-Studio interface for turning an idea into a structured PRD, live screenshot"></a>
+      <h4>PRD-Studio</h4>
+      <p> Turn a rough idea into a structured PRD, with Mermaid diagrams and offline-first local storage.</p>
+      <p><code>PWA · Mermaid · local storage</code> — <a href="https://prd-rawman.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/PRD-Studio">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://why-fi-sistempakar.vercel.app" title="Launch Why-FI"><img src="assets/previews/why-fi.svg" width="100%" alt="Why-FI expert system consultation interface, live screenshot"></a>
+      <h4>Why-FI</h4>
+      <p> Diagnoses Wi-Fi problems with IF-THEN rules. Every conclusion is ranked by certainty factor and can explain WHY it asked and HOW it concluded.</p>
+      <p><code>Python · forward chaining · certainty factor</code> — <a href="https://why-fi-sistempakar.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/Why-FI">Repository</a></p>
     </td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Backend & Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    <td width="50%" valign="top">
+      <a href="https://game-farm-2-0.vercel.app" title="Play Game-Farm-2.0"><img src="assets/previews/game-farm-2-0.svg" width="100%" alt="Game-Farm-2.0 farming gameplay with fields and HUD, screenshot"></a>
+      <h4>Game-Farm-2.0</h4>
+      <p> A 2D farming simulator on plain HTML5 Canvas. No game engine.</p>
+      <p><code>HTML5 Canvas · JavaScript</code> — <a href="https://game-farm-2-0.vercel.app">Play demo</a> · <a href="https://github.com/RahmannCH/Game-Farm-2.0">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>More in PortoRawman.</b> The full project index, background, and contact live in my portfolio.</p>
+      <p><a href="https://porto-rawman.vercel.app"><img src="assets/badges/open-porto.svg" alt="Open PortoRawman"></a></p>
+    </td>
+  </tr>
+</table>
+
+### More Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pandu-beasiswa-sistem-pakar.vercel.app" title="Launch Pandu Beasiswa"><img src="assets/previews/pandu-beasiswa.svg" width="100%" alt="Pandu Beasiswa expert system interface, live screenshot"></a>
+      <h4>Pandu Beasiswa</h4>
+      <p> Scholarship eligibility expert system with explainable rules. A screening aid, not an official decision.</p>
+      <p><code>Rules · WHY/HOW</code> — <a href="https://pandu-beasiswa-sistem-pakar.vercel.app">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://warung-rawman.vercel.app" title="Launch Warung Rawman"><img src="assets/previews/warung-rawman.svg" width="100%" alt="Warung Rawman point-of-sale interface, live screenshot"></a>
+      <h4>Warung Rawman</h4>
+      <p> Offline-first point-of-sale PWA for small shops, with receipt printing and PIN-protected operation.</p>
+      <p><code>PWA · ESC/POS</code> — <a href="https://warung-rawman.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/warung-rawman">Repository</a></p>
     </td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Architecture & Cloud</b></td>
+    <td width="50%" valign="top">
+      <a href="https://virtual-pet-tekom.vercel.app" title="Launch VirtualPet DFA"><img src="assets/previews/virtualpet-dfa.svg" width="100%" alt="VirtualPet DFA playable automaton interface, live screenshot"></a>
+      <h4>VirtualPet DFA</h4>
+      <p> Deterministic finite automata as a playable virtual pet. State transitions you can poke.</p>
+      <p><code>JavaScript · DFA</code> — <a href="https://virtual-pet-tekom.vercel.app">Live demo</a> · <a href="https://github.com/RahmannCH/VirtualPet_TeKom">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RahmannCH/SiLumbung" title="Open SiLumbung repository"><img src="assets/previews/silumbung.svg" width="100%" alt="SiLumbung Java Swing food-bank dashboard with stock, simulated funds, pending requests, and expiry batches, application screenshot"></a>
+      <h4>SiLumbung</h4>
+      <p> A Java 17 Swing food-bank application for donations, inventory, recipient queues, distribution, and route planning, built on hand-written data structures.</p>
+      <p><code>Java 17 · Swing · data structures</code> — <a href="https://github.com/RahmannCH/SiLumbung">Repository</a></p>
+      <details>
+        <summary><b>How the featured systems fit together</b></summary>
+        <br>
+        PortoRawman is the front door. Zadify and CodeChrome are product-style web apps.
+        ClassTon, Why-FI, and Pandu Beasiswa are learning and rule-based expert systems.
+        PRD-Studio, Warung Rawman, Game-Farm-2.0, VirtualPet DFA, and SiLumbung
+        cover product workflow, offline POS, game loops, automata, and data structures.
+        Every screenshot above is the real program. The web projects link to live
+        demos; SiLumbung is a desktop Java application and links to its repository.
+      </details>
+    </td>
+  </tr>
+</table>
+
+
+---
+
+<span id="tech-arsenal"></span>
+## Tech Arsenal
+
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tech-matrix-static.svg">
+    <img src="assets/tech-matrix.svg" width="840" alt="Tech matrix: TypeScript, Next.js, React, Python, Java, Pyodide, Canvas, Web Audio, PWA, Vercel">
+  </picture>
+</div>
+
+<br>
+
+<table width="100%">
+  <tr>
+    <td width="18%" valign="top"><b>Build</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/Linux_Terminal-4D4D4D?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+      <img src="assets/badges/tech-typescript.svg" alt="TypeScript">
+      <img src="assets/badges/tech-javascript.svg" alt="JavaScript">
+      <img src="assets/badges/tech-react.svg" alt="React">
+      <img src="assets/badges/tech-nextjs.svg" alt="Next.js">
+      <img src="assets/badges/tech-vite.svg" alt="Vite">
+      <img src="assets/badges/tech-tailwind.svg" alt="Tailwind CSS">
+    </td>
+  </tr>
+  <tr>
+    <td width="18%" valign="top"><b>Systems</b></td>
+    <td>
+      <img src="assets/badges/tech-python.svg" alt="Python">
+      <img src="assets/badges/tech-java.svg" alt="Java">
+      <img src="assets/badges/tech-pyodide.svg" alt="Pyodide">
+      <img src="assets/badges/tech-canvas.svg" alt="HTML5 Canvas">
+      <img src="assets/badges/tech-webaudio.svg" alt="Web Audio">
+      <img src="assets/badges/tech-pwa.svg" alt="PWA">
+    </td>
+  </tr>
+  <tr>
+    <td width="18%" valign="top"><b>Ship</b></td>
+    <td>
+      <img src="assets/badges/tech-git.svg" alt="Git">
+      <img src="assets/badges/tech-actions.svg" alt="GitHub Actions">
+      <img src="assets/badges/tech-vercel.svg" alt="Vercel">
     </td>
   </tr>
 </table>
@@ -206,114 +227,68 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 ---
 
 <span id="academic"></span>
-## 🎓 Academic & Background
+## Academic
 
-<details>
-  <summary><b>📖 Click to expand Education & Leadership Details</b></summary>
-  <br/>
-  <blockquote>
-    <b>Universitas Lambung Mangkurat (ULM)</b><br/>
-    <i>Bachelor of Computer Science (S1 Ilmu Komputer) — FMIPA</i><br/>
-    • Current undergraduate student specializing in software engineering, algorithms, and automata theory.<br/>
-    • Active member of HIMAKOM (Himpunan Mahasiswa Ilmu Komputer).<br/><br/>
-    <b>SMKN 1 Banjarmasin</b><br/>
-    <i>Teknik Jaringan Komputer & Telekomunikasi (TJKT) — Graduated 2025</i><br/>
-    • Focused on networking infrastructure, routing, server administration, and cybersecurity fundamentals.
-  </blockquote>
-</details>
+- **Universitas Lambung Mangkurat** — B.Sc. Computer Science, Faculty of Mathematics and Natural Sciences. Focus: software engineering, algorithms, automata, and expert systems.
+- **SMKN 1 Banjarmasin** — Computer Networks and Telecommunications, graduated 2025. Focus: networking, routing, and server administration.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/now-playing.svg?v=20261002" width="480" alt="Now Playing Card" />
-</div>
 
-<br/><br/>
+
+---
+
+<span id="activity"></span>
+## Recent Development Activity
+
+<!-- ACTIVITY_START -->
+- 🚀 Pushed to [RahmannCH/SiLumbung](https://github.com/RahmannCH/SiLumbung): _"Add SiLumbung runnable JAR"_ · 2026-12-20
+- 🚀 Pushed to [RahmannCH/Why-FI](https://github.com/RahmannCH/Why-FI): _"Audit mendalam Why-FI v1.4: logic, UI/UX, dan referensi"_ · 2026-12-17
+- 🚀 Pushed to [RahmannCH/ClassTon](https://github.com/RahmannCH/ClassTon): _"ClassTon: aplikasi belajar Python untuk pelajar SMP"_ · 2026-12-13
+<!-- ACTIVITY_END -->
+
+<sub>Refreshed automatically by GitHub Actions from public GitHub events.</sub>
 
 ---
 
 <span id="analytics"></span>
-## ⚡ Recent Development Activity
-<!-- ACTIVITY_START -->
-<!-- ACTIVITY_END -->
-
----
-
-## 📊 Analytics & Metrics
+## Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RahmannCH&theme=dracula&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=F0F6FC&show_icons=true" alt="GitHub Stats" />
-  &nbsp;
-  <!-- Dynamic GitHub Stats API (Deploy api/stats.ts to Vercel and replace the URL below!) -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmannCH&theme=dracula&hide_border=true&bg_color=0D1117&title_color=00FFFF&text_color=F0F6FC&layout=compact" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <h3>🐍 Contribution Graph Activity</h3>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/RahmannCH/RahmannCH/main/assets/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+    <source media="(max-width: 600px)" srcset="assets/github-stats-mobile.svg">
+    <img src="assets/github-stats.svg" width="840" alt="GitHub stats for RahmannCH, generated from public API data and refreshed daily by GitHub Actions">
   </picture>
 </div>
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
-
+<div align="center">
+  <h3>🐍 Contribution Snake</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg">
+    <img src="assets/github-contribution-grid-snake-dark.svg" width="840" alt="Animated snake eating RahmannCH contribution graph, regenerated by GitHub Actions">
+  </picture>
+</div>
 
 ---
 
 <span id="guestbook"></span>
-## ✍️ Interactive Guestbook
+## Guestbook
 
-Want to say hi, collaborate, or leave feedback? **[Click here to sign the guestbook](https://github.com/RahmannCH/RahmannCH/issues/new?template=guestbook.yml&title=Guestbook%3A+Hello!)** and your message will automatically appear below via GitHub Actions!
-
-<div align="center">
+Visited from a demo, a repo, or campus? **[Leave a note](https://github.com/RahmannCH/RahmannCH/issues/new?template=guestbook.yml&title=Guestbook%3A+Hello!)**. Entries are moderated before they appear here.
 
 <!-- GUESTBOOK_START -->
-| User | Message | Date |
-| :--- | :--- | :---: |
-| <img src="https://github.com/RahmannCH.png" width="30" style="border-radius:50%;" /> **[@RahmannCH](https://github.com/RahmannCH)** | Welcome to my GitHub profile! Click the link above to leave a message. | *Oct 2026* |
+No entries yet. Be the first.
 <!-- GUESTBOOK_END -->
 
-</div>
-
-<br/>
+---
 
 <span id="connect"></span>
-## 🌐 Connect With Me
+## Connect
 
 <div align="center">
-  <a href="https://biodata-saya-one.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-1A1A1A?style=for-the-badge&logo=vercel&logoColor=00FFFF" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-nur-rahman-b57975384" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=00FFFF" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/mangch._" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-1A1A1A?style=for-the-badge&logo=instagram&logoColor=00FFFF" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="https://tiktok.com/@rahmanch._" target="_blank">
-    <img src="https://img.shields.io/badge/TIKTOK-1A1A1A?style=for-the-badge&logo=tiktok&logoColor=00FFFF" alt="TikTok" />
-  </a>
-  &nbsp;
-  <a href="https://discord.gg/mamangch" target="_blank">
-    <img src="https://img.shields.io/badge/DISCORD-1A1A1A?style=for-the-badge&logo=discord&logoColor=00FFFF" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="mailto:rahmannch19@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/EMAIL-1A1A1A?style=for-the-badge&logo=gmail&logoColor=00FFFF" alt="Email" />
-  </a>
-
-  <br/><br/>
-
-  <p align="center">
-    <a href="https://visitcount.itsvg.in" target="_blank"><img src="https://komarev.com/ghpvc/?username=RahmannCH&icon=10&color=00FFFF&style=flat-square" alt="Profile Views" /></a>
-  </p>
-
+  <a href="https://porto-rawman.vercel.app"><img src="assets/badges/connect-porto.svg" alt="PortoRawman portfolio"></a>
+  <a href="https://www.linkedin.com/in/muhammad-nur-rahman-b57975384"><img src="assets/badges/connect-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://instagram.com/mangch._"><img src="assets/badges/connect-instagram.svg" alt="Instagram"></a>
+  <a href="https://tiktok.com/@rahmanch._"><img src="assets/badges/connect-tiktok.svg" alt="TikTok"></a>
+  <a href="https://discord.gg/mamangch"><img src="assets/badges/connect-discord.svg" alt="Discord"></a>
+  <a href="mailto:rahmannch19@gmail.com"><img src="assets/badges/connect-email.svg" alt="Email"></a>
 </div>

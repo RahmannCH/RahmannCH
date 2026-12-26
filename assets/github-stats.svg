@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="225" viewBox="0 0 840 225" role="img" aria-label="GitHub stats for RahmannCH: 32 public repositories, 2 followers, 3 stars">
+<rect width="840" height="225" rx="10" fill="#0D1117" stroke="#30363D"/>
+<text x="30" y="38" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#E6EDF3">RahmannCH on GitHub</text>
+<text x="810" y="38" text-anchor="end" font-family="Verdana,sans-serif" font-size="11" fill="#8B949E">member since Sep 2025 · updated 22 Dec 2026</text>
+<text x="30" y="78" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#00FFFF">32</text><text x="30" y="102" font-family="Verdana,sans-serif" font-size="12" fill="#8B949E">Public repos</text>
+<text x="225" y="78" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#00FFFF">2</text><text x="225" y="102" font-family="Verdana,sans-serif" font-size="12" fill="#8B949E">Followers</text>
+<text x="420" y="78" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#00FFFF">2</text><text x="420" y="102" font-family="Verdana,sans-serif" font-size="12" fill="#8B949E">Following</text>
+<text x="615" y="78" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#00FFFF">3</text><text x="615" y="102" font-family="Verdana,sans-serif" font-size="12" fill="#8B949E">Stars earned</text>
+<rect x="30" y="140" width="182" height="10" fill="#F7DF1E"><title>JavaScript 24%</title></rect>
+<circle cx="35" cy="172" r="4" fill="#F7DF1E"/><text x="43" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">JavaScript 24%</text>
+<rect x="212" y="140" width="160" height="10" fill="#3178C6"><title>TypeScript 21%</title></rect>
+<circle cx="217" cy="172" r="4" fill="#3178C6"/><text x="225" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">TypeScript 21%</text>
+<rect x="372" y="140" width="129" height="10" fill="#E34F26"><title>HTML 17%</title></rect>
+<circle cx="377" cy="172" r="4" fill="#E34F26"/><text x="385" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">HTML 17%</text>
+<rect x="501" y="140" width="106" height="10" fill="#ED8B00"><title>Java 14%</title></rect>
+<circle cx="506" cy="172" r="4" fill="#ED8B00"/><text x="514" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">Java 14%</text>
+<rect x="608" y="140" width="76" height="10" fill="#A371F7"><title>CSS 10%</title></rect>
+<circle cx="613" cy="172" r="4" fill="#A371F7"/><text x="621" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">CSS 10%</text>
+<rect x="684" y="140" width="106" height="10" fill="#8B949E"><title>Other 14%</title></rect>
+<circle cx="689" cy="172" r="4" fill="#8B949E"/><text x="697" y="176" font-family="Verdana,sans-serif" font-size="11" fill="#E6EDF3">Other 14%</text>
+<text x="30" y="202" font-family="Verdana,sans-serif" font-size="10" fill="#8B949E">Language share = primary language across non-fork repositories, not lines of code.</text></svg>
