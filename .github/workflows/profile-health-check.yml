@@ -33,8 +33,9 @@ jobs:
               if (count >= 5) break;
               if (event.type === 'PushEvent') {
                 const repoName = event.repo.name;
-                const commits = event.payload.commits.length;
-                const msg = event.payload.commits[0]?.message.split('\n')[0] || 'Updates';
+                const commitList = Array.isArray(event.payload.commits) ? event.payload.commits : [];
+                const commits = event.payload.size ?? commitList.length;
+                const msg = commitList[0]?.message.split('\n')[0] || 'Updates';
                 activityLog += `  <li>🚀 Pushed <b>${commits}</b> commit(s) to <a href="https://github.com/${repoName}">${repoName}</a>: <i>"${msg}"</i></li>\n`;
                 count++;
               } else if (event.type === 'IssuesEvent' && event.payload.action === 'opened') {
