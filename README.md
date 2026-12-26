@@ -235,11 +235,7 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 <!-- ACTIVITY_START -->
 
 <ul>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/SiLumbung">RahmannCH/SiLumbung</a>: <i>"Add SiLumbung runnable JAR"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Why-FI">RahmannCH/Why-FI</a>: <i>"Sisakan satu tombol cetak PDF di hasil Why-FI v1.3.2"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Why-FI">RahmannCH/Why-FI</a>: <i>"Teruskan rute asli ke fungsi Vercel Why-FI"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Why-FI">RahmannCH/Why-FI</a>: <i>"Buka rincian hasil, perjelas I01, dan lengkapi PDF riwayat Why-FI v1.3.1"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Why-FI">RahmannCH/Why-FI</a>: <i>"Perbaiki routing Vercel Why-FI"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/PRD-Studio">RahmannCH/PRD-Studio</a>: <i>"docs: polish PRD-Studio README with real screenshots"</i></li>
 </ul>
 
 <!-- ACTIVITY_END -->
