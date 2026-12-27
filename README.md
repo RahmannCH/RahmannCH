@@ -235,10 +235,10 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 <!-- ACTIVITY_START -->
 
 <ul>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/SiLumbung">RahmannCH/SiLumbung</a>: <i>"docs: overhaul README SiLumbung"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Biodata-Saya">RahmannCH/Biodata-Saya</a>: <i>"docs: overhaul README Biodata Saya"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/VirtualPet_TeKom">RahmannCH/VirtualPet_TeKom</a>: <i>"docs: overhaul README VirtualPet TeKom"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/VirtualPet_TeKom">RahmannCH/VirtualPet_TeKom</a>: <i>"docs: overhaul README VirtualPet TeKom"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Zadify">RahmannCH/Zadify</a>: <i>"Merge pull request #1 from RahmannCH/docs/readme-zadify-final"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Analisis-Numerik">RahmannCH/Analisis-Numerik</a>: <i>"docs: overhaul README Analisis Numerik"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/fishiwak">RahmannCH/fishiwak</a>: <i>"docs: overhaul README fishiwak"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Game-Farm-2.0">RahmannCH/Game-Farm-2.0</a>: <i>"docs: polish Game-Farm-2.0 README with real screenshots"</i></li>
   <li>🚀 Pushed to <a href="https://github.com/RahmannCH/warung-rawman">RahmannCH/warung-rawman</a>: <i>"docs: polish warung-rawman README with real screenshots"</i></li>
 </ul>
 
