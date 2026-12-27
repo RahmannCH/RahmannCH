@@ -235,7 +235,11 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 <!-- ACTIVITY_START -->
 
 <ul>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/PRD-Studio">RahmannCH/PRD-Studio</a>: <i>"docs: polish PRD-Studio README with real screenshots"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/porto3.0">RahmannCH/porto3.0</a>: <i>"Merge pull request #1 from RahmannCH/docs/readme-porto3.0"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Why-FI">RahmannCH/Why-FI</a>: <i>"docs: polish Why-FI README with real screenshots"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"docs: overhaul README lokaeksplora"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/fishiwak">RahmannCH/fishiwak</a>: <i>"docs: polish fishiwak README with real screenshots"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/porto2.0">RahmannCH/porto2.0</a>: <i>"docs: overhaul README porto2.0"</i></li>
 </ul>
 
 <!-- ACTIVITY_END -->
