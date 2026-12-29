@@ -235,11 +235,11 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 <!-- ACTIVITY_START -->
 
 <ul>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"feat: web Kabinet Loka Eksplora selaras kalender dan 49 proker"</i></li>
   <li>🚀 Pushed to <a href="https://github.com/RahmannCH/HTML-Facebook-Login">RahmannCH/HTML-Facebook-Login</a>: <i>"security: netralkan arsip latihan login"</i></li>
   <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Validasi-Java-TeKom">RahmannCH/Validasi-Java-TeKom</a>: <i>"docs: overhaul README Validasi Java TeKom"</i></li>
   <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Analisis-Numerik">RahmannCH/Analisis-Numerik</a>: <i>"docs: overhaul README Analisis Numerik"</i></li>
   <li>🚀 Pushed to <a href="https://github.com/RahmannCH/granddesign-rahman">RahmannCH/granddesign-rahman</a>: <i>"docs: overhaul README granddesign Rahman"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/Zadify">RahmannCH/Zadify</a>: <i>"docs: replace Zadify README banner with wide identity banner"</i></li>
 </ul>
 
 <!-- ACTIVITY_END -->
