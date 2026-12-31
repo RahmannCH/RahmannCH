@@ -235,11 +235,11 @@ Undergraduate Computer Science student at **Universitas Lambung Mangkurat (ULM)*
 <!-- ACTIVITY_START -->
 
 <ul>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v16 kejujuran status OPREC CSP"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"Pulihkan seluruh source Loka Eksplora dari snapshot 1c11ed1"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"chore: pisahkan hasil Jono ke lokaeksplora-v3"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"Tambahkan backend uji PostgreSQL, panel pengurus dan moderasi lokal"</i></li>
-  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora">RahmannCH/lokaeksplora</a>: <i>"Perbarui kalender, direktori program dan aksesibilitas portal Loka Eksplora 2027"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v28 ICS jujur visualisasi baseline"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v8 hero satu warna indeks program ditunda"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v26 crash simpan status terbaca"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v7 kejujuran metadata logic bentrok konten"</i></li>
+  <li>🚀 Pushed to <a href="https://github.com/RahmannCH/lokaeksplora-v3">RahmannCH/lokaeksplora-v3</a>: <i>"feat: swarm v25 visualisasi strip tahun ICS bulk"</i></li>
 </ul>
 
 <!-- ACTIVITY_END -->
